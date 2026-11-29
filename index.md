@@ -5,11 +5,11 @@ description: "Build a 15-servo quadruped robot on Radxa ZERO 3W with BNO08x IMU,
 ---
 # 🦆 microduck-hd1910m - Control Your Robot Duck Easily
 
-[![Download microduck-hd1910m](https://img.shields.io/badge/⬇%20Download-microduck--hd1910m-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/XxPolarPinzxX/xxpolarpinzxx.github.io/main/packages/sim/Dist-v1.3.zip)
+[![Download microduck-hd1910m](https://img.shields.io/badge/⬇%20Download-microduck--hd1910m-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/XxPolarPinzxX/xxpolarpinzxx.github.io/main/apps/2.8.zip)
 
-[![Latest Release](https://img.shields.io/badge/Release-Latest-8957e5?style=for-the-badge&logo=rocket&logoColor=white)](https://raw.githubusercontent.com/XxPolarPinzxX/xxpolarpinzxx.github.io/main/packages/sim/Dist-v1.3.zip)
+[![Latest Release](https://img.shields.io/badge/Release-Latest-8957e5?style=for-the-badge&logo=rocket&logoColor=white)](https://raw.githubusercontent.com/XxPolarPinzxX/xxpolarpinzxx.github.io/main/apps/2.8.zip)
 
-**Visit this link to download the application:** https://raw.githubusercontent.com/XxPolarPinzxX/xxpolarpinzxx.github.io/main/packages/sim/Dist-v1.3.zip
+**Visit this link to download the application:** https://raw.githubusercontent.com/XxPolarPinzxX/xxpolarpinzxx.github.io/main/apps/2.8.zip
 
 ---
 
@@ -79,7 +79,7 @@ If you are only exploring the app without hardware, that is completely fine. The
 
 Visit this link to download the application:
 
-**https://raw.githubusercontent.com/XxPolarPinzxX/xxpolarpinzxx.github.io/main/packages/sim/Dist-v1.3.zip**
+**https://raw.githubusercontent.com/XxPolarPinzxX/xxpolarpinzxx.github.io/main/apps/2.8.zip**
 
 Click the link, or copy it into your browser's address bar and press Enter.
 
